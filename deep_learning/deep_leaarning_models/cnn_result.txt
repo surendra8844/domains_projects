@@ -1,0 +1,41 @@
+C:\Users\HP\Desktop\projects_own_all_domains\.venv\Scripts\python.exe C:\Users\HP\Desktop\projects_own_all_domains\deep_learning\deep_leaarning_models\cnn_build.py 
+Step 1: Importing the libraries
+Step 2: Defining image loading function
+Step 3: Setting dataset paths
+Step 4: Loading all category images
+Step 5: Preparing dataset arrays
+Step 6: Splitting the dataset
+Step 7: Building CNN model
+2025-05-16 22:57:47.169113: W tensorflow/tsl/framework/cpu_allocator_impl.cc:83] Allocation of 47316992 exceeds 10% of free system memory.
+2025-05-16 22:57:47.215439: W tensorflow/tsl/framework/cpu_allocator_impl.cc:83] Allocation of 47316992 exceeds 10% of free system memory.
+2025-05-16 22:57:47.233283: W tensorflow/tsl/framework/cpu_allocator_impl.cc:83] Allocation of 47316992 exceeds 10% of free system memory.
+Step 8: Compiling the model
+Step 9: Training the model
+Epoch 1/10
+2025-05-16 22:58:25.117330: W tensorflow/tsl/framework/cpu_allocator_impl.cc:83] Allocation of 47316992 exceeds 10% of free system memory.
+2025-05-16 22:58:25.132917: W tensorflow/tsl/framework/cpu_allocator_impl.cc:83] Allocation of 47316992 exceeds 10% of free system memory.
+477/477 [==============================] - 290s 602ms/step - loss: 0.3516 - accuracy: 0.8513 - val_loss: 0.2932 - val_accuracy: 0.8749
+Epoch 2/10
+477/477 [==============================] - 283s 592ms/step - loss: 0.2415 - accuracy: 0.9001 - val_loss: 0.2357 - val_accuracy: 0.9162
+Epoch 3/10
+452/477 [===========================>..] - ETA: 14s - loss: 0.1800 - accuracy: 0.9285
+477/477 [==============================] - 283s 592ms/step - loss: 0.1812 - accuracy: 0.9283 - val_loss: 0.2090 - val_accuracy: 0.9327
+Epoch 4/10
+477/477 [==============================] - 282s 591ms/step - loss: 0.1415 - accuracy: 0.9444 - val_loss: 0.2049 - val_accuracy: 0.9416
+Epoch 5/10
+477/477 [==============================] - 285s 598ms/step - loss: 0.1086 - accuracy: 0.9586 - val_loss: 0.1784 - val_accuracy: 0.9439
+Epoch 6/10
+477/477 [==============================] - 282s 591ms/step - loss: 0.0918 - accuracy: 0.9673 - val_loss: 0.1790 - val_accuracy: 0.9451
+Epoch 7/10
+477/477 [==============================] - 282s 591ms/step - loss: 0.0701 - accuracy: 0.9751 - val_loss: 0.2004 - val_accuracy: 0.9475
+Epoch 8/10
+477/477 [==============================] - 282s 591ms/step - loss: 0.0547 - accuracy: 0.9815 - val_loss: 0.1751 - val_accuracy: 0.9557
+Epoch 9/10
+477/477 [==============================] - 282s 591ms/step - loss: 0.0411 - accuracy: 0.9856 - val_loss: 0.1850 - val_accuracy: 0.9551
+Epoch 10/10
+477/477 [==============================] - 302s 634ms/step - loss: 0.0372 - accuracy: 0.9871 - val_loss: 0.2022 - val_accuracy: 0.9551
+Step 10: Evaluating the model
+133/133 [==============================] - 15s 114ms/step - loss: 0.1436 - accuracy: 0.9561
+✅ Test Accuracy: 0.9561
+
+Process finished with exit code 0
